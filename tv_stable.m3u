@@ -1,11 +1,12 @@
 #EXTM3U
 # 央视 + 地方台 + 历年春晚 · 精选稳定源
-# 条目数：139（央视频道 21 / 地方台 78 / 历年春晚 40）
+# 条目数：136（央视频道 21 / 地方台 75 / 历年春晚 40）
 # 验证时间：2026-12-15 19:40（北京时间），逐条实测：HTTP 200/206 → m3u8 逐层解析到真实切片 → 首字节 TS(0x47)/fMP4(ftyp) → ffmpeg 抽帧确认有画面（非黑屏、非占位卡片）
 # 央视频道：CCTV-1～15、17 + CGTN 四语种，均为 CMSRICT/GITV 官方 CDN 直连；同名第二条为不同 CDN 的备用源。
 # 地方台：省级卫视 + 浙江/河北/江苏/广东/四川多地市台 + 苏州4K/河北4K/南国都市4K；同名第二条为备用源。
 # 未收录：CCTV-16 奥林匹克、海峡卫视（现有公开源均为第三方中转，标准播放器无法解析）、内蒙古/新疆/兵团/三沙卫视（暂无可用源）。
-# 已剔除：虎牙直播、B站直播、体育赛事直播间（本列表只保留央视+地方台+春晚）。
+# 已剔除：虎牙直播、B站直播、体育赛事直播间（本列表只保留央视+地方台+春晚）；2026-12-23 巡检剔除 哈尔滨新闻综合、哈尔滨影视、哈尔滨生活（stream.hrbtv.net DNS 无解析，连续 2 天以上）。
+# 最近巡检：2026-12-23 10:00（北京时间），逐条实测（慢速单线程复测失败源），全部通过。
 # 历年春晚：1983–2026 共 37 届（36 届单文件完整版，2005 届为 77 分钟精编；2026 届为央视网官方分段 1/4–4/4）；1992、1997、1998、2012、2016、2019、2023 暂无可验证源。
 
 # ===== 央视频道（21 条） =====
@@ -52,7 +53,7 @@ https://0472.org/hls/cgtnx.m3u8
 #EXTINF:-1 tvg-name="CGTN阿语" group-title="央视频道",CGTN阿语
 https://0472.org/hls/cgtna.m3u8
 
-# ===== 地方台（78 条） =====
+# ===== 地方台（75 条） =====
 #EXTINF:-1 tvg-name="北京卫视" group-title="地方台",北京卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="地方台",东方卫视
@@ -159,12 +160,6 @@ http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b56237284
 https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
 #EXTINF:-1 tvg-name="东莞新闻综合" group-title="地方台",东莞新闻综合
 https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
-#EXTINF:-1 tvg-name="哈尔滨新闻综合" group-title="地方台",哈尔滨新闻综合
-http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
-#EXTINF:-1 tvg-name="哈尔滨影视" group-title="地方台",哈尔滨影视
-http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
-#EXTINF:-1 tvg-name="哈尔滨生活" group-title="地方台",哈尔滨生活
-http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
 #EXTINF:-1 tvg-name="苏州新闻综合" group-title="地方台",苏州新闻综合
 https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
 #EXTINF:-1 tvg-name="苏州社会经济" group-title="地方台",苏州社会经济
