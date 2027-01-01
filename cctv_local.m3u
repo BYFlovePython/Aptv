@@ -1,16 +1,14 @@
 #EXTM3U
 # 央视 + 地方台 + 体育赛事 + 虎牙 + B站 + 历年春晚 播放列表（每条均已实测：HTTP 200/206 + 首段为真实 TS/fMP4/MP4/FLV 视频数据，AES-128 加密源已解密校验；抽帧确认有画面；同源占位/回放兜底流已剔除）
-# 条目数：170（央视频道 30 / 地方台 73 / 体育赛事 10 / 虎牙直播 10 / B站直播 7 / 历年春晚 40）
+# 条目数：167（央视频道 27 / 地方台 73 / 体育赛事 10 / 虎牙直播 10 / B站直播 7 / 历年春晚 40）
 # 生成时间：2026-12-15 14:25（北京时间）
 # 说明：同频道第二条为备用，第一条不通时切第二条；虎牙/B站条目为平台直播间，主播下播后会失效，央视频道/地方台为电视台直连源较稳定。
 # 体育赛事说明：广东体育原 metvbox AES-128 源已于 2026-12-26 巡检确认失效剔除（暂无替代源）；五星体育/北京体育休闲/CCTV-5+ 暂无可稳定验证的公开源，未收录；其余为虎牙/斗鱼体育轮播直播间（足球/篮球/排球/斯诺克/台球/拳赛）。
-# 已剔除：山西/内蒙古/厦门/新疆/兵团/三沙卫视（暂无可用源）、iptv.catvod.com 20 条（该代理已降级为占位回放流）；2026-12-23 巡检剔除 哈尔滨新闻综合、哈尔滨影视、哈尔滨生活（stream.hrbtv.net DNS 无解析，连续 2 天以上）、CCTV-14 少儿 163189 备用源（切片持续 502，播放列表停在旧序列，主源正常）；2026-12-26 巡检剔除 河北卫视第 2 条 token 源（tv.pull.hebtv.com 连续 3 天 HTTP 403，主源正常）、广东体育 metvbox 源（AES key 与全部分片 404，播放列表停在 seq 4424 不再推进）。
-# 最近巡检：2026-12-26 10:04（北京时间），逐条实测（慢速单线程复测失败源；动态直播间未开播但房间有效者保留），全部通过。
+# 已剔除：山西/内蒙古/厦门/新疆/兵团/三沙卫视（暂无可用源）、iptv.catvod.com 20 条（该代理已降级为占位回放流）；2026-12-23 巡检剔除 哈尔滨新闻综合、哈尔滨影视、哈尔滨生活（stream.hrbtv.net DNS 无解析，连续 2 天以上）、CCTV-14 少儿 163189 备用源（切片持续 502，播放列表停在旧序列，主源正常）；2026-12-26 巡检剔除 河北卫视第 2 条 token 源（tv.pull.hebtv.com 连续 3 天 HTTP 403，主源正常）、广东体育 metvbox 源（AES key 与全部分片 404，播放列表停在 seq 4424 不再推进）；2027-01-01 巡检剔除 CCTV-1 综合、CCTV-8 电视剧、CCTV-10 科教 的 163189 备用源（cdn5.163189.xyz：播放列表冻结在旧序列，CCTV-1 seq 8325、CCTV-8 seq 8038、CCTV-10 seq 237，09:43–10:06 连续 6 轮不推进，CCTV-10 抽帧为静态测试卡与旧节目画面，各台 cmsrict 主源正常）。
+# 最近巡检：2027-01-01 10:07（北京时间），逐条实测（慢速单线程复测失败源；动态直播间未开播但房间有效者保留），全部通过。
 # 历年春晚说明：收录 1983–2026 共 37 届（36 届单文件完整版，实测时长 2.7–4.7 小时、抽帧有画面；2026 届为央视网官方分段版 1/4–4/4，标清 480x270）；1992、1997、1998、2012、2016、2019、2023 暂无可验证源，未收录；2005 年仅找到 77 分钟精编片段，已在名称标注。
 #EXTINF:-1 tvg-name="CCTV-1 综合" group-title="央视频道",CCTV-1 综合
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV-1 综合" group-title="央视频道",CCTV-1 综合
-http://cdn5.163189.xyz/163189/cctv1
 #EXTINF:-1 tvg-name="CCTV-2 财经" group-title="央视频道",CCTV-2 财经
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-2 财经" group-title="央视频道",CCTV-2 财经
@@ -33,14 +31,10 @@ http://cdn5.163189.xyz/163189/cctv6
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-8 电视剧" group-title="央视频道",CCTV-8 电视剧
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV-8 电视剧" group-title="央视频道",CCTV-8 电视剧
-http://cdn5.163189.xyz/163189/cctv8
 #EXTINF:-1 tvg-name="CCTV-9 纪录" group-title="央视频道",CCTV-9 纪录
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-10 科教" group-title="央视频道",CCTV-10 科教
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV-10 科教" group-title="央视频道",CCTV-10 科教
-http://cdn5.163189.xyz/163189/cctv10
 #EXTINF:-1 tvg-name="CCTV-11 戏曲" group-title="央视频道",CCTV-11 戏曲
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-11 戏曲" group-title="央视频道",CCTV-11 戏曲
